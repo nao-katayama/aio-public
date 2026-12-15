@@ -36,7 +36,7 @@ if (document.querySelector('pre.mermaid')) {
 
 // GitHub Pages (project pages) 用設定
 export default defineConfig({
-  site: 'https://project-ai-owner.github.io',
+  site: 'https://nao-katayama.github.io',
   base: '/aio-public',
   markdown: {
     remarkPlugins: [remarkMermaid],
